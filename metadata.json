@@ -1,0 +1,6 @@
+{
+  "name": "Sheet Genius AI",
+  "description": "Intelligent AI-powered Excel generator that converts uploaded documents, scanned images, unstructured text, and sample datasets into formatted multi-sheet Excel workbooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
